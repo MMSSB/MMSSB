@@ -52,7 +52,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MMSSB&show_icons=true&theme=transparent&hide_border=true&title_color=1896e5&icon_color=1896e5&text_color=8b949e)
+<!--![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MMSSB&show_icons=true&theme=transparent&hide_border=true&title_color=1896e5&icon_color=1896e5&text_color=8b949e)-->
 
 </div>
 ```[cite: 5]
